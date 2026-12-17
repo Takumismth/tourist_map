@@ -1,0 +1,21 @@
+/* Leaflet overrides + tiny helpers (layout is Tailwind) */
+.leaflet-popup-content-wrapper {
+  background: #1a2332;
+  color: #f1f5f9;
+  border-radius: 12px;
+  border: 1px solid #2d3a4f;
+  box-shadow: 0 8px 30px rgba(0,0,0,.4);
+}
+.leaflet-popup-tip { background: #1a2332; }
+.leaflet-popup-content { margin: 12px 14px; font-size: 0.82rem; }
+.leaflet-container a { color: #7dd3fc; }
+
+#account-bar:not(.hidden) { display: flex; }
+#subfilters:not(.hidden) { display: flex; }
+#acc-user:not(.hidden) { display: block; }
+#acc-guest.hidden, #acc-user.hidden, #account-bar.hidden, #subfilters.hidden, #account-overlay.hidden { display: none !important; }
+
+.lang-btn[data-active="true"] {
+  background: #0ea5e9;
+  color: #fff;
+}
